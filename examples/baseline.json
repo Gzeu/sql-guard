@@ -1,0 +1,82 @@
+{
+  "tool": "sql-guard",
+  "version": "1.0.0",
+  "summary": "Scanned 4 statements and found 4 findings.",
+  "metrics": {
+    "statements": 4,
+    "findings": 4,
+    "rules": {
+      "SELECT_STAR": 1,
+      "UNSCOPED_DELETE": 1,
+      "UNSCOPED_UPDATE": 1,
+      "DESTRUCTIVE_DDL": 1
+    },
+    "bytes": 99,
+    "lines": 5,
+    "checksum": "ce5a2ee9",
+    "score": 15,
+    "grade": "E",
+    "high": 3,
+    "warn": 1,
+    "info": 0
+  },
+  "score": 15,
+  "grade": "E",
+  "counts": {
+    "high": 3,
+    "warn": 1,
+    "info": 0
+  },
+  "items": [
+    {
+      "id": "SELECT_STAR",
+      "level": "warn",
+      "where": "line 1",
+      "message": "SELECT * couples code to column order"
+    },
+    {
+      "id": "UNSCOPED_DELETE",
+      "level": "high",
+      "where": "line 2",
+      "message": "DELETE without WHERE clause"
+    },
+    {
+      "id": "UNSCOPED_UPDATE",
+      "level": "high",
+      "where": "line 3",
+      "message": "UPDATE without WHERE clause"
+    },
+    {
+      "id": "DESTRUCTIVE_DDL",
+      "level": "high",
+      "where": "line 4",
+      "message": "Destructive DDL statement"
+    }
+  ],
+  "rules": [
+    {
+      "id": "SELECT_STAR",
+      "level": "warn",
+      "message": "SELECT * couples code to column order",
+      "fix": "Review line 1 and align it with the documented SELECT_STAR rule."
+    },
+    {
+      "id": "UNSCOPED_DELETE",
+      "level": "high",
+      "message": "DELETE without WHERE clause",
+      "fix": "Review line 2 and align it with the documented UNSCOPED_DELETE rule."
+    },
+    {
+      "id": "UNSCOPED_UPDATE",
+      "level": "high",
+      "message": "UPDATE without WHERE clause",
+      "fix": "Review line 3 and align it with the documented UNSCOPED_UPDATE rule."
+    },
+    {
+      "id": "DESTRUCTIVE_DDL",
+      "level": "high",
+      "message": "Destructive DDL statement",
+      "fix": "Review line 4 and align it with the documented DESTRUCTIVE_DDL rule."
+    }
+  ]
+}
