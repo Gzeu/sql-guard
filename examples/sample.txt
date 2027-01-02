@@ -1,0 +1,4 @@
+SELECT * FROM users;
+DELETE FROM sessions;
+UPDATE accounts SET active = 0;
+DROP TABLE legacy_logs;
